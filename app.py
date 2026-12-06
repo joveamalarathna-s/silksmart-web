@@ -66,7 +66,7 @@ Reply with:
 Farmer notes: {notes or 'None'}
 Do not claim laboratory confirmation. This is an educational preliminary screening only.
 """
-    result = client.models.generate_content(model="gemini-2.5-flash-lite", contents=[prompt, img])
+    result = client.models.generate_content(model="gemini-3.5-flash-lite", contents=[prompt, img])
     return result.text or "No response returned."
 
 # ---------- Sidebar ----------
